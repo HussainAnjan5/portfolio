@@ -11,6 +11,4 @@ export default defineConfig({
   output: "hybrid",
   adapter: vercel(),
   integrations: [mdx(), sitemap(), solidJs(), tailwind({ applyBaseStyles: false })],
-})
-
-
+});
